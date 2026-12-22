@@ -1,6 +1,6 @@
 cask "proxy-monster-desktop" do
-  version "0.1.17"
-  sha256 "ff6fb3756cf04fe1ddfc7e58af02411317a2b6b518bd343f18aeee79c6304d88"
+  version "0.1.18"
+  sha256 "8b8ce1243b711a3a50401dbc3c12ebab480064b640516d2b5e2953615944a3c6"
 
   url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v#{version}/ProxyMonsterDesktop_#{version}_darwin_universal.zip"
   name "Proxy Monster Desktop"
