@@ -1,28 +1,28 @@
 class Pmon < Formula
   desc "Reach a database through proxy-monster on a stable local port"
   homepage "https://github.com/ridi-oss/proxy-monster"
-  version "0.1.17"
+  version "0.1.18"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.17/pmon_0.1.17_darwin_arm64.tar.gz"
-      sha256 "6e516c23c91357ed8ad29082e71f94c6c65c4c5a49ad6902c177cc1177a9121e"
+      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.18/pmon_0.1.18_darwin_arm64.tar.gz"
+      sha256 "cb0ed14fae03d2be187f9af449456583a6240d8f399020b50f605f36e4c5a34a"
     end
     on_intel do
-      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.17/pmon_0.1.17_darwin_amd64.tar.gz"
-      sha256 "7ce3f0e1d6793790ed1e17f8269472b3402a83ad22d3d8d318047fb8613fdca6"
+      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.18/pmon_0.1.18_darwin_amd64.tar.gz"
+      sha256 "b8198952a52915804fea24b39626c4a64341744e75cd879aefd23c61e76e7859"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.17/pmon_0.1.17_linux_arm64.tar.gz"
-      sha256 "dbd17a5f3bc247c4c36375e8eed5c50d6dd2cac9a929db9498a32b8ddf95b140"
+      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.18/pmon_0.1.18_linux_arm64.tar.gz"
+      sha256 "fafadbc65e4fd2eb085630e367588489dd96959153d02ed30a0da7454f8bc126"
     end
     on_intel do
-      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.17/pmon_0.1.17_linux_amd64.tar.gz"
-      sha256 "cdce48b70e7cba82c44b30698fc6f429279202b7e32dda00179ff4141365751f"
+      url "https://github.com/ridi-oss/proxy-monster/releases/download/pmon-v0.1.18/pmon_0.1.18_linux_amd64.tar.gz"
+      sha256 "44310775c3935d04b1bd42b19c4f20b74855c00e224ebebfbc825b5088ccb1e8"
     end
   end
 
